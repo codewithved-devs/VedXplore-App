@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:tools="http://schemas.android.com/tools"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <item
+        android:id="@+id/homeBottomNavHome"
+        android:title="Home"
+        app:showAsAction="never"
+        android:icon="@drawable/icon_home" />
+
+    <item
+        android:id="@+id/homeBottomNavExplore"
+        android:title="Explore"
+        app:showAsAction="never"
+        android:icon="@drawable/icon_explore" />
+
+
+    <item
+        android:id="@+id/homeBottomNavBookings"
+        android:title="Bookings"
+        app:showAsAction="never"
+        android:icon="@drawable/icon_bookings" />
+
+    <item
+        android:id="@+id/homeBottomNavEntertainment"
+        android:title="Entertainment"
+        app:showAsAction="never"
+        android:icon="@drawable/icon_entertainment" />
+</menu>

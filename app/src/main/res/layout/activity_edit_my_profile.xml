@@ -1,0 +1,155 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/scrollView"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#000000"
+    android:padding="70dp"
+    tools:context=".EditMyProfileActivity">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center_horizontal">
+
+        <!-- Profile Picture -->
+        <ImageView
+            android:id="@+id/ivEditProfileImage"
+            android:layout_width="120dp"
+            android:layout_height="120dp"
+            android:layout_marginTop="16dp"
+            android:layout_marginBottom="12dp"
+            android:src="@drawable/user_photo"
+            android:scaleType="centerCrop"
+            android:background="@drawable/profile_image_circle"
+            android:padding="4dp" />
+
+        <TextView
+            android:id="@+id/tvTapToChange"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/tap_to_change"
+            android:textStyle="bold"
+            android:textColor="#DDFFFFFF"
+            android:textSize="12sp"
+            android:layout_marginBottom="20dp" />
+
+        <!-- Full Name -->
+        <EditText
+            android:id="@+id/etEditFullName"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="@string/hint_full_name"
+            android:inputType="textPersonName"
+            android:textColor="@android:color/white"
+            android:textColorHint="#CCFFFFFF"
+            android:drawableLeft="@drawable/user_photo"
+            android:drawablePadding="10dp"
+            android:background="@drawable/edittext_background"
+            android:padding="12dp"
+            android:textSize="16sp"
+            android:layout_marginBottom="12dp"/>
+
+        <!-- Username -->
+        <EditText
+            android:id="@+id/etEditUserName"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="@string/hint_username"
+            android:inputType="textPersonName"
+            android:textColor="@android:color/white"
+            android:textColorHint="#CCFFFFFF"
+            android:drawableLeft="@drawable/user_photo"
+            android:drawablePadding="10dp"
+            android:background="@drawable/edittext_background"
+            android:padding="12dp"
+            android:textSize="16sp"
+            android:layout_marginBottom="12dp"/>
+
+        <!-- Mobile -->
+        <EditText
+            android:id="@+id/etEditMobileNo"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="@string/hint_mobile_number"
+            android:textColor="@android:color/white"
+            android:textColorHint="#CCFFFFFF"
+            android:inputType="phone"
+            android:drawableLeft="@drawable/ic_phone"
+            android:drawablePadding="10dp"
+            android:background="@drawable/edittext_background"
+            android:padding="12dp"
+            android:textSize="16sp"
+            android:layout_marginBottom="12dp"/>
+
+        <!-- Email -->
+        <EditText
+            android:id="@+id/etEditEmail"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="@string/hint_email"
+            android:textColor="@color/white"
+            android:textColorHint="#CCFFFFFF"
+            android:inputType="textEmailAddress"
+            android:drawablePadding="10dp"
+            android:background="@drawable/edittext_background"
+            android:drawableLeft="@drawable/ic_email"
+            android:padding="12dp"
+            android:textSize="16sp"
+            android:layout_marginBottom="24dp"/>
+
+        <!-- Password -->
+        <EditText
+            android:id="@+id/etEditPassword"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="@string/hint_password"
+            android:textColor="@android:color/white"
+            android:textColorHint="#CCFFFFFF"
+            android:inputType="textPassword"
+            android:drawablePadding="10dp"
+            android:background="@drawable/edittext_background"
+            android:padding="12dp"
+            android:textSize="18sp"
+            android:layout_marginBottom="12dp" />
+
+        <!-- Save Changes Button -->
+        <Button
+            android:id="@+id/btnUpdateChanges"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/btn_update_changes"
+            android:backgroundTint="#00C853"
+            android:textColor="#FFFFFF"
+            android:textStyle="bold"
+            android:textAllCaps="false"
+            android:layout_marginBottom="12dp" />
+
+        <!-- Delete Account Button -->
+        <Button
+            android:id="@+id/btnDeleteUser"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Delete Account"
+            android:backgroundTint="#FF5252"
+            android:textColor="#FFFFFF"
+            android:textStyle="bold"
+            android:textAllCaps="false"
+            android:layout_marginBottom="24dp" />
+
+        <!-- Go Back -->
+        <TextView
+            android:id="@+id/tvGoBack"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/tv_cancel_go_back"
+            android:textColor="#AD1234"
+            android:textSize="14sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="40dp"
+            android:gravity="center"
+            android:padding="10dp"/>
+    </LinearLayout>
+</ScrollView>

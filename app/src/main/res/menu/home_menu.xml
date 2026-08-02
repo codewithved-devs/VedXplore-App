@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+  <item
+      android:id="@+id/menuMyLocation"
+      android:title="My Location"
+      app:showAsAction="always"
+      android:icon="@drawable/mylocation" />
+
+  <item
+      android:id="@+id/menuMyProfile"
+      android:title="My Profile"
+      app:showAsAction="always"
+      android:icon="@drawable/myprofile" />
+
+  <item
+      android:id="@+id/menuSettings"
+      android:title="Settings"
+      app:showAsAction="never" />
+
+  <item
+      android:id="@+id/menuContactUs"
+      android:title="Contact Us"
+      app:showAsAction="never" />
+
+  <item
+      android:id="@+id/menuAboutUs"
+      android:title="About Us"
+      app:showAsAction="never" />
+
+  <item
+      android:id="@+id/menuQRScanner"
+      android:title="QR Scanner"
+      app:showAsAction="always"
+      android:icon="@drawable/ic_scan_qr" />
+
+  <item
+      android:id="@+id/menuLogout"
+      android:title="Logout"
+      app:showAsAction="always"
+      android:icon="@drawable/logout" />
+
+  <item
+      android:id="@+id/menuQRCode"
+      android:title="QR / Barcode"
+      app:showAsAction="never" />
+
+  <item
+      android:id="@+id/menuEditProfile"
+      android:title="Edit Profile"
+      app:showAsAction="never" />
+
+  <!-- ✅ Theme Switch -->
+  <item
+      android:id="@+id/action_theme_switch"
+      android:title="Theme"
+      app:showAsAction="always"
+      app:actionLayout="@layout/action_theme_switch" />
+
+</menu>

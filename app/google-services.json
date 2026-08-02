@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "65142370441",
+    "project_id": "vedcreatxapp",
+    "storage_bucket": "vedcreatxapp.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:65142370441:android:9ea4492a5be061d5ce5658",
+        "android_client_info": {
+          "package_name": "com.example.vedcreationapp"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "65142370441-2i63enj1ohkd0cn2raiaohjhg67kprc0.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.vedcreationapp",
+            "certificate_hash": "6f826093c71445f0aa14de94e811a5330d04e32d"
+          }
+        },
+        {
+          "client_id": "65142370441-9a89ns0ncnsnbtkcgmjjh1fl3l49r5gb.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyABDZ7P4Zt2gRSHeHWyTg_Nwisgnyz0unU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "65142370441-9a89ns0ncnsnbtkcgmjjh1fl3l49r5gb.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

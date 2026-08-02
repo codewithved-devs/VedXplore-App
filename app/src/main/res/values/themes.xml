@@ -1,0 +1,24 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme (Light) -->
+    <style name="Base.Theme.VedCreationApp" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Action Bar / Primary -->
+        <item name="colorPrimary">#28D1C2</item>
+        <item name="colorOnPrimary">#AF3B8C</item>
+        <item name="colorPrimaryContainer">#28D1C2</item>
+
+        <!-- Background / Text -->
+        <item name="android:colorBackground">#FFFFFF</item>
+        <item name="colorOnBackground">#000000</item>
+        <item name="android:textColor">#000000</item>
+    </style>
+
+    <!-- ActionBar version -->
+    <style name="ShowActionBar" parent="Theme.Material3.DayNight">
+        <item name="colorPrimary">#28D1C2</item>
+        <item name="colorOnPrimary">#AF3B8C</item>
+        <item name="colorPrimaryContainer">#28D1C2</item>
+    </style>
+
+    <!-- Main app theme -->
+    <style name="Theme.VedCreationApp" parent="Base.Theme.VedCreationApp" />
+</resources>

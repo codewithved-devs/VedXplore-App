@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@color/white"
+    android:padding="16dp"
+    tools:context=".Fragment.BookingsFragment">
+
+    <ImageView
+        android:id="@+id/ivBookingImage"
+        android:layout_width="match_parent"
+        android:layout_height="250dp"
+        android:scaleType="fitCenter"
+        android:background="#000000"
+        android:padding="10dp"
+        android:fitsSystemWindows="true"
+        android:contentDescription="Captured or selected booking image" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center"
+        android:layout_marginTop="20dp"
+        android:weightSum="2">
+
+        <Button
+            android:id="@+id/btnBookingCaptureImage"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:layout_marginEnd="8dp"
+            android:text="Capture Image"
+            android:background="@drawable/btn_bg_shape" />
+
+        <Button
+            android:id="@+id/btnBookingPickImage"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:layout_marginStart="8dp"
+            android:text="Pick from Gallery"
+            android:background="@drawable/btn_bg_shape" />
+    </LinearLayout>
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="200dp"
+        android:layout_marginTop="20dp"
+        android:fillViewport="true">
+
+        <TextView
+            android:id="@+id/tvBookingDisplayText"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Extracted Text will be displayed here"
+            android:fontFamily="sans-serif"
+            android:textColor="@color/black"
+            android:textStyle="italic"
+            android:textSize="14sp"
+            android:gravity="center"
+            android:padding="10dp"
+            android:minLines="4"
+            android:background="@drawable/et_bg_shape" />
+    </ScrollView>
+
+    <!-- New Buttons -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center"
+        android:layout_marginTop="20dp"
+        android:weightSum="3">
+
+        <Button
+            android:id="@+id/btnBookingCopy"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="Copy Text"
+            android:background="@drawable/btn_bg_shape" />
+
+        <Button
+            android:id="@+id/btnBookingShare"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="Share Text"
+            android:background="@drawable/btn_bg_shape" />
+
+        <Button
+            android:id="@+id/btnBookingSave"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="Save Text"
+            android:background="@drawable/btn_bg_shape" />
+    </LinearLayout>
+
+</LinearLayout>

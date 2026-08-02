@@ -1,0 +1,51 @@
+<resources>
+    <string name="app_name">VedXplore</string>
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+    <string name="title_activity_my_location">MyLocationActivity</string>
+
+    <string name="email_us">Email Us</string>
+    <string name="email_value">support@vedxplore.com</string>
+
+    <string name="call_us">Call Us</string>
+    <string name="phone_value">+91 98765 43210</string>
+
+    <string name="address_us">Visit Us</string>
+    <string name="address_value">Takshashila Polytechnic, Amravati, MH</string>
+
+    <string name="send_feedback">Send Feedback</string>
+
+
+    <string name="app_logo">App Logo</string>
+    <string name="about_title">About VedCreation App</string>
+    <string name="about_description">VedCreation is a modern travel app designed to help you explore stunning destinations, videos, tips, and cultural information – all in one place.</string>
+    <string name="about_developer">👤 Developed by: Vedant Tayade</string>
+    <string name="about_version">📱 Version: 1.0.0</string>
+    <string name="about_email">📧 Email: yourmail@example.com</string>
+    <string name="rate_button">⭐ Rate this App</string>
+    <string name="share_button">📤 Share with Friends</string>
+
+
+    <string name="now_playing">now playing...</string>
+    <string name="song_name_placeholder">( Song Name )</string>
+    <string name="start_time">Start Time</string>
+    <string name="end_time">End Time</string>
+
+    <string name="search_hint">Search destinations...</string>
+    <string name="mic_button_desc">Voice search mic button</string>
+    <string name="slider_title">Top Destinations</string>
+    <string name="you_said_text">You said: Goa</string> <!-- Replace dynamically in code -->
+    <string name="image_slider_desc">Image slider showing top travel places</string>
+
+
+    <string name="tap_to_change">Tap to change</string>
+    <string name="hint_full_name">Full Name</string>
+    <string name="hint_username">Username</string>
+    <string name="hint_mobile_number">Mobile Number</string>
+    <string name="hint_email">Email</string>
+    <string name="hint_password">Password (min 6 characters)</string>
+    <string name="btn_update_changes">Update Changes</string>
+    <string name="tv_cancel_go_back">Cancel and Go Back</string>
+
+
+</resources>

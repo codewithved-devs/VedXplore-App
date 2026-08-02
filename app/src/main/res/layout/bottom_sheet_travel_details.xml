@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/bottomSheetLayout"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:background="@android:color/white">
+
+    <ImageView
+        android:id="@+id/bottomSheetImage"
+        android:layout_width="match_parent"
+        android:layout_height="180dp"
+        android:scaleType="centerCrop" />
+
+    <TextView
+        android:id="@+id/bottomSheetName"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Manali Hills"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        android:layout_marginTop="12dp"
+        android:textColor="#000" />
+
+    <TextView
+        android:id="@+id/bottomSheetDestination"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Manali"
+        android:textSize="16sp"
+        android:textColor="#757575" />
+
+    <TextView
+        android:id="@+id/bottomSheetDescription"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Snowy peaks and peaceful valleys..."
+        android:textSize="14sp"
+        android:layout_marginTop="6dp"
+        android:textColor="#444" />
+
+    <TextView
+        android:id="@+id/bottomSheetPrice"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="₹8499"
+        android:textSize="16sp"
+        android:textStyle="bold"
+        android:textColor="#E91E63"
+        android:layout_marginTop="10dp" />
+
+    <TextView
+        android:id="@+id/bottomSheetRating"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="⭐ 4.7"
+        android:textSize="15sp"
+        android:layout_marginTop="4dp" />
+
+    <TextView
+        android:id="@+id/bottomSheetDays"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="⏱ 4 Days"
+        android:textSize="14sp"
+        android:layout_marginTop="2dp" />
+
+    <Button
+        android:id="@+id/bottomSheetBookBtn"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Book Trip"
+        android:layout_marginTop="16dp"
+        android:textAllCaps="false"
+        android:backgroundTint="#FFC107"
+        android:textColor="#000" />
+
+</LinearLayout>

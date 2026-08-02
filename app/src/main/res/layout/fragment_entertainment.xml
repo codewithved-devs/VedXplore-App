@@ -1,0 +1,232 @@
+<?xml version="1.0" encoding="utf-8"?><ScrollView
+
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:tools="http://schemas.android.com/tools"
+    tools:context=".Fragment.EntertainmentFragment">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center"
+        android:padding="16dp">
+
+        <!-- Title -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Your mood Today"
+            android:textColor="@color/design_default_color_error"
+            android:fontFamily="@font/adamina"
+            android:layout_marginTop="90dp"
+            android:textSize="25sp" />
+
+        <!-- Now Playing Info -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center"
+            android:layout_marginTop="20dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Now playing:"
+                android:textColor="@color/design_default_color_error"
+                android:fontFamily="@font/adamina"
+                android:textSize="16sp" />
+
+            <ImageView
+                android:layout_width="20dp"
+                android:layout_height="20dp"
+                android:layout_marginStart="8dp"
+                android:src="@drawable/music_library" />
+
+            <TextView
+                android:id="@+id/tvEntertainmentSongName"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="( Song Name )"
+                android:textColor="@color/design_default_color_error"
+                android:layout_marginStart="8dp"
+                android:fontFamily="@font/adamina"
+                android:textSize="16sp" />
+
+        </LinearLayout>
+
+        <!-- Song Image -->
+        <ImageView
+            android:id="@+id/ivEntertainmentSongCoverPage"
+            android:layout_width="250dp"
+            android:layout_height="250dp"
+            android:layout_marginTop="30dp"
+            android:src="@drawable/kesariya_cover"
+            android:scaleType="fitXY" />
+
+        <!-- Visualizer -->
+        <com.example.vedcreationapp.BarVisualizerView
+            android:id="@+id/barVisualizer"
+            android:layout_width="250dp"
+            android:layout_height="50dp"
+            android:layout_marginTop="16dp" />
+
+        <!-- SeekBar -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center"
+            android:layout_marginTop="20dp">
+
+            <TextView
+                android:id="@+id/tvEntertainmentCurrentTime"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="00:00"
+                android:textColor="#ffffff"
+                android:textSize="13sp"
+                android:fontFamily="@font/agbalumo"
+                android:textStyle="italic" />
+
+            <SeekBar
+                android:id="@+id/sbEntertainmentSongProgress"
+                android:layout_width="200dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="10dp"
+                android:layout_marginEnd="10dp"
+                android:thumbTint="#2AD737"
+                android:progressBackgroundTint="#ffffff" />
+
+            <TextView
+                android:id="@+id/tvEntertainmentEndTime"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="00:00"
+                android:textColor="#ffffff"
+                android:textSize="13sp"
+                android:fontFamily="@font/agbalumo"
+                android:textStyle="italic" />
+
+        </LinearLayout>
+
+        <!-- Media Controls -->
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:gravity="center"
+            android:orientation="horizontal">
+
+            <ImageView
+                android:id="@+id/ivEntertainmentPrevious"
+                android:layout_width="40dp"
+                android:layout_height="40dp"
+                android:layout_margin="6dp"
+                android:src="@drawable/icon_prev"
+                app:tint="@color/design_default_color_error" />
+
+            <ImageView
+                android:id="@+id/ivEntertainmentBackward"
+                android:layout_width="40dp"
+                android:layout_height="40dp"
+                android:layout_margin="6dp"
+                android:src="@drawable/icon_backward"
+                app:tint="@color/design_default_color_error" />
+
+            <ImageView
+                android:id="@+id/ivEntertainmentPlay"
+                android:layout_width="40dp"
+                android:layout_height="40dp"
+                android:layout_margin="6dp"
+                android:src="@drawable/icon_play"
+                app:tint="@color/design_default_color_error" />
+
+            <ImageView
+                android:id="@+id/ivEntertainmentForward"
+                android:layout_width="40dp"
+                android:layout_height="40dp"
+                android:layout_margin="6dp"
+                android:src="@drawable/icon_forward"
+                app:tint="@color/design_default_color_error" />
+
+            <ImageView
+                android:id="@+id/ivEntertainmentNext"
+                android:layout_width="40dp"
+                android:layout_height="40dp"
+                android:layout_margin="6dp"
+                android:src="@drawable/icon_next"
+                app:tint="@color/design_default_color_error" />
+
+        </LinearLayout>
+        <!-- Shuffle and Repeat -->
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center"
+            android:layout_marginTop="12dp">
+
+            <ImageView
+                android:id="@+id/ivEntertainmentShuffle"
+                android:layout_width="40dp"
+                android:layout_height="40dp"
+                android:src="@drawable/icon_shuffle"
+                android:layout_marginEnd="32dp"
+                app:tint="@color/white"
+                android:alpha="0.5" />
+
+            <ImageView
+                android:id="@+id/ivEntertainmentRepeat"
+                android:layout_width="40dp"
+                android:layout_height="40dp"
+                android:src="@drawable/icon_repeat"
+                android:layout_marginStart="32dp"
+                app:tint="@color/white"
+                android:alpha="0.5" />
+
+        </LinearLayout>
+
+        <!-- Volume & Song List -->
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginTop="16dp"
+            android:gravity="center_vertical">
+
+            <ImageView
+                android:id="@+id/ivVolumeIcon"
+                android:layout_width="24dp"
+                android:layout_height="24dp"
+                android:src="@drawable/volume"
+                android:layout_marginEnd="12dp" />
+
+            <SeekBar
+                android:id="@+id/volumeSeekBar"
+                android:layout_width="200dp"
+                android:layout_height="wrap_content"
+                android:progressBackgroundTint="#ffffff"
+                android:thumbTint="#16B81C" />
+
+            <Button
+                android:id="@+id/btnSongList"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Song List"
+                android:layout_gravity="center"
+                android:textColor="#ffffff"
+                android:backgroundTint="#16B81C"
+                android:paddingHorizontal="16dp"
+                android:layout_margin="20dp"/>
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+</ScrollView>
